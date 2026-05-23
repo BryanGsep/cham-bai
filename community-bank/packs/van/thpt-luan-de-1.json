@@ -1,0 +1,81 @@
+{
+  "id": "van-thpt-luan-de-1",
+  "title": "Văn THPT — Luận đề (Pack 1)",
+  "subject": "Văn",
+  "author": "chambai-vn",
+  "license": "CC-BY-SA-4.0",
+  "updatedAt": "2026-05-10",
+  "questions": [
+    {
+      "content": "Tác giả của \"Vợ Nhặt\" là ai?",
+      "options": ["Kim Lân", "Nam Cao", "Nguyễn Tuân", "Vũ Trọng Phụng"],
+      "correctIndex": 0,
+      "difficulty": 1,
+      "tags": "lop12,vo-nhat"
+    },
+    {
+      "content": "Nhân vật chính trong \"Chí Phèo\" của Nam Cao tên là?",
+      "options": ["Chí Phèo", "Lão Hạc", "Anh Pha", "Chị Dậu"],
+      "correctIndex": 0,
+      "difficulty": 1,
+      "tags": "lop11,chi-pheo"
+    },
+    {
+      "content": "\"Số Đỏ\" của Vũ Trọng Phụng thuộc thể loại gì?",
+      "options": ["Tiểu thuyết hiện thực phê phán", "Truyện ngắn", "Bút ký", "Thơ"],
+      "correctIndex": 0,
+      "difficulty": 2,
+      "tags": "lop11,so-do"
+    },
+    {
+      "content": "Hình tượng \"sông Đà\" được Nguyễn Tuân khắc hoạ trong tác phẩm nào?",
+      "options": [
+        "Người lái đò sông Đà",
+        "Vang bóng một thời",
+        "Chữ người tử tù",
+        "Sông Đà"
+      ],
+      "correctIndex": 0,
+      "difficulty": 2,
+      "tags": "lop12,nguyen-tuan"
+    },
+    {
+      "content": "\"Đôi mắt\" của Nam Cao viết về chủ đề chính nào?",
+      "options": [
+        "Cách nhìn đời của người nghệ sĩ",
+        "Tình yêu đôi lứa",
+        "Cuộc sống nông thôn",
+        "Chiến tranh chống Pháp"
+      ],
+      "correctIndex": 0,
+      "difficulty": 3,
+      "tags": "lop11,nam-cao"
+    },
+    {
+      "content": "Nhân vật Mị trong \"Vợ chồng A Phủ\" là người dân tộc nào?",
+      "options": ["H'Mông", "Thái", "Tày", "Kinh"],
+      "correctIndex": 0,
+      "difficulty": 1,
+      "tags": "lop12,vo-chong-a-phu"
+    },
+    {
+      "content": "Tác phẩm \"Rừng xà nu\" của Nguyễn Trung Thành lấy bối cảnh ở đâu?",
+      "options": ["Tây Nguyên", "Tây Bắc", "Nam Bộ", "Bắc Bộ"],
+      "correctIndex": 0,
+      "difficulty": 2,
+      "tags": "lop12,rung-xa-nu"
+    },
+    {
+      "content": "Bài thơ \"Đất Nước\" trích trong trường ca nào của Nguyễn Khoa Điềm?",
+      "options": [
+        "Mặt đường khát vọng",
+        "Nhật ký trong tù",
+        "Việt Bắc",
+        "Đường Kách mệnh"
+      ],
+      "correctIndex": 0,
+      "difficulty": 2,
+      "tags": "lop12,dat-nuoc"
+    }
+  ]
+}

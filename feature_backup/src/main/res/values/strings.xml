@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_feature_title">Sao lưu &amp; khôi phục</string>
+    <string name="backup_feature_desc">Lưu dữ liệu vào Drive/OneDrive/máy — không cần đăng nhập</string>
+    <string name="backup_screen_title">Sao lưu &amp; khôi phục</string>
+</resources>

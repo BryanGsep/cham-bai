@@ -1,0 +1,129 @@
+# ---------- Gradle ----------
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ---------- Build outputs ----------
+build/
+*/build/
+out/
+bin/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---------- Android binaries ----------
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ---------- Signing / secrets ----------
+*.keystore
+*.jks
+keystore.properties
+signing.properties
+google-services.json
+release/
+
+# ---------- Local config ----------
+local.properties
+local.gradle
+gradle.properties.local
+
+# ---------- IDE — IntelliJ / Android Studio ----------
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+.project
+.classpath
+.settings/
+
+# ---------- VS Code ----------
+.vscode/
+*.code-workspace
+
+# ---------- KSP / generated sources ----------
+**/generated/
+**/build/generated/
+**/build/intermediates/
+**/build/outputs/
+**/build/tmp/
+**/build/reports/
+**/build/test-results/
+
+# ---------- Compose Compiler reports ----------
+**/compose-reports/
+**/compose-metrics/
+
+# ---------- Lint / detekt / ktlint ----------
+lint-results*.html
+lint-results*.xml
+lint-results*.txt
+detekt-report.*
+ktlint-report.*
+
+# ---------- Logs & crash dumps ----------
+*.log
+*.hprof
+heapdump*
+crash-*.log
+*.stackdump
+
+# ---------- OS junk ----------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ---------- Editor backup ----------
+*~
+*.swp
+*.swo
+*.bak
+
+# ---------- Test runtime ----------
+*.coverage
+**/test-output/
+**/build/test-results/
+**/build/jacoco/
+
+# ---------- ChấmBài app-specific ----------
+# Generated PDFs / cache from PdfWriter
+app-generated-pdf/
+exam-cache/
+
+# Local DB exports / backup .chambai bundles
+*.chambai
+*.sqlite
+*.sqlite-journal
+*.db
+*.db-journal
+
+# Captured images from camera scan tests
+test-captures/
+*.jpg.test
+*.png.test
+
+# OpenCV native libs (downloaded at build)
+*/libs/opencv-*.aar.local
+
+# Generated descriptor sidecars (cacheDir)
+*.descriptor.json.local
+
+# Plan / scratch files
+plans-local/
+scratch/
+
+# ---------- Misc ----------
+*.pyc
+__pycache__/
+node_modules/

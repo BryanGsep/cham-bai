@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="community_bank_feature_title">Ngân hàng câu hỏi cộng đồng</string>
+    <string name="community_bank_feature_desc">Tải bộ câu hỏi miễn phí do GV chia sẻ trên GitHub</string>
+    <string name="community_bank_screen_title">Cộng đồng</string>
+</resources>

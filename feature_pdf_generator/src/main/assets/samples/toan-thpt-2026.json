@@ -1,0 +1,177 @@
+[
+  {
+    "content": "Đạo hàm của hàm số f(x) = x^3 - 3x^2 + 2 là?",
+    "options": ["3x^2 - 6x", "3x^2 - 6x + 2", "x^2 - 3x", "3x - 6"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,dao-ham"
+  },
+  {
+    "content": "Tập xác định của hàm số y = log₂(x - 3) là?",
+    "options": ["(3; +∞)", "[3; +∞)", "(-∞; 3)", "ℝ \\ {3}"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,logarit"
+  },
+  {
+    "content": "Giá trị của tích phân ∫₀¹ 2x dx là?",
+    "options": ["1", "2", "1/2", "0"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,tich-phan"
+  },
+  {
+    "content": "Số phức z = 3 + 4i có mô đun bằng?",
+    "options": ["5", "7", "25", "1"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,so-phuc"
+  },
+  {
+    "content": "Trong không gian Oxyz, khoảng cách từ điểm A(1; 2; 3) đến mặt phẳng x + y + z = 0 là?",
+    "options": ["2√3", "√3", "6", "3"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,hinh-toa-do"
+  },
+  {
+    "content": "Cho cấp số cộng (uₙ) có u₁ = 2, công sai d = 3. Giá trị của u₁₀ là?",
+    "options": ["29", "30", "32", "27"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop11,cap-so-cong"
+  },
+  {
+    "content": "Phương trình log₂(x + 1) = 3 có nghiệm là?",
+    "options": ["7", "8", "9", "5"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,phuong-trinh-logarit"
+  },
+  {
+    "content": "Hàm số y = x^4 - 2x^2 đạt cực tiểu tại?",
+    "options": ["x = ±1", "x = 0", "x = 1", "x = -1"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,cuc-tri"
+  },
+  {
+    "content": "Số tổ hợp chập 3 của 5 phần tử là?",
+    "options": ["10", "15", "60", "20"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop11,to-hop"
+  },
+  {
+    "content": "Nghiệm phương trình sin(x) = 1/2 trên khoảng (0; π) là?",
+    "options": ["π/6 và 5π/6", "π/3", "π/4 và 3π/4", "π/2"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop11,luong-giac"
+  },
+  {
+    "content": "Tích phân ∫ cos(x) dx bằng?",
+    "options": ["sin(x) + C", "-sin(x) + C", "tan(x) + C", "-cos(x) + C"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,nguyen-ham"
+  },
+  {
+    "content": "Trong mặt phẳng Oxy, đường tròn (x-2)² + (y+1)² = 9 có tâm và bán kính là?",
+    "options": ["I(2; -1), R = 3", "I(-2; 1), R = 9", "I(2; -1), R = 9", "I(2; 1), R = 3"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop10,duong-tron"
+  },
+  {
+    "content": "Hệ số của x² trong khai triển (1 + 2x)⁵ là?",
+    "options": ["40", "10", "20", "80"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop11,nhi-thuc-newton"
+  },
+  {
+    "content": "Cho hình chóp S.ABC có SA ⊥ (ABC), SA = a, đáy là tam giác đều cạnh a. Thể tích khối chóp là?",
+    "options": ["a³√3/12", "a³√3/4", "a³/3", "a³√3/6"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop11,the-tich-chop"
+  },
+  {
+    "content": "Đạo hàm của y = e^(2x) là?",
+    "options": ["2e^(2x)", "e^(2x)", "e^(2x)/2", "2x·e^(2x)"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,dao-ham-mu"
+  },
+  {
+    "content": "Tổng các nghiệm của phương trình 2x² - 5x + 3 = 0 là?",
+    "options": ["5/2", "-5/2", "3/2", "-3/2"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop10,phuong-trinh-bac-2"
+  },
+  {
+    "content": "Trong không gian Oxyz, vectơ pháp tuyến của mặt phẳng 2x - y + 3z + 1 = 0 là?",
+    "options": ["(2; -1; 3)", "(2; 1; 3)", "(-2; 1; -3)", "(1; -1; 1)"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,mat-phang"
+  },
+  {
+    "content": "Số đường tiệm cận của đồ thị hàm số y = (x+2)/(x-1) là?",
+    "options": ["2", "1", "0", "3"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,tiem-can"
+  },
+  {
+    "content": "Cho hàm số y = f(x) liên tục trên ℝ và ∫₀² f(x) dx = 5. Khi đó ∫₀² 3f(x) dx bằng?",
+    "options": ["15", "8", "5/3", "10"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,tich-phan-tinh-chat"
+  },
+  {
+    "content": "Cho ma trận A = [[1, 2], [3, 4]]. Định thức của A là?",
+    "options": ["-2", "-10", "10", "2"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "dai-hoc,dinh-thuc"
+  },
+  {
+    "content": "Phương trình mặt cầu tâm O(0;0;0), bán kính 5 là?",
+    "options": ["x² + y² + z² = 25", "x² + y² + z² = 5", "(x-5)² + y² + z² = 0", "x² + y² + z² = √5"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,mat-cau"
+  },
+  {
+    "content": "Tập nghiệm bất phương trình |x - 2| < 3 là?",
+    "options": ["(-1; 5)", "(-3; 3)", "(2; 5)", "(-5; 5)"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop10,bat-phuong-trinh"
+  },
+  {
+    "content": "Giới hạn lim(x→0) sin(x)/x bằng?",
+    "options": ["1", "0", "+∞", "không tồn tại"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop11,gioi-han"
+  },
+  {
+    "content": "Diện tích hình phẳng giới hạn bởi y = x² và y = 2x là?",
+    "options": ["4/3", "2/3", "1/2", "8/3"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,dien-tich"
+  },
+  {
+    "content": "Đạo hàm cấp 2 của y = x³ là?",
+    "options": ["6x", "3x²", "6", "3"],
+    "correctIndex": 0,
+    "subject": "Toán",
+    "tags": "lop12,dao-ham-cap-2"
+  }
+]

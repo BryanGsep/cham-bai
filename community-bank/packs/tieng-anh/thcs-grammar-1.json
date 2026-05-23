@@ -1,0 +1,85 @@
+{
+  "id": "tieng-anh-thcs-grammar-1",
+  "title": "Tiếng Anh THCS — Ngữ pháp cơ bản (Pack 1)",
+  "subject": "Tiếng Anh",
+  "author": "chambai-vn",
+  "license": "CC-BY-SA-4.0",
+  "updatedAt": "2026-05-10",
+  "questions": [
+    {
+      "content": "She _____ to school every day.",
+      "options": ["go", "goes", "going", "gone"],
+      "correctIndex": 1,
+      "difficulty": 1,
+      "tags": "thcs,present-simple"
+    },
+    {
+      "content": "They _____ football yesterday.",
+      "options": ["play", "played", "plays", "playing"],
+      "correctIndex": 1,
+      "difficulty": 1,
+      "tags": "thcs,past-simple"
+    },
+    {
+      "content": "I have _____ apple.",
+      "options": ["a", "an", "the", "any"],
+      "correctIndex": 1,
+      "difficulty": 1,
+      "tags": "thcs,article"
+    },
+    {
+      "content": "If it _____ tomorrow, we will stay home.",
+      "options": ["rains", "rain", "will rain", "rained"],
+      "correctIndex": 0,
+      "difficulty": 2,
+      "tags": "thcs,conditional"
+    },
+    {
+      "content": "He is _____ tall than his brother.",
+      "options": ["more", "much", "taller", "tallest"],
+      "correctIndex": 2,
+      "difficulty": 2,
+      "tags": "thcs,comparative"
+    },
+    {
+      "content": "We _____ been waiting for an hour.",
+      "options": ["have", "has", "had", "is"],
+      "correctIndex": 0,
+      "difficulty": 2,
+      "tags": "thcs,present-perfect"
+    },
+    {
+      "content": "She speaks English _____.",
+      "options": ["fluent", "fluently", "fluence", "fluentness"],
+      "correctIndex": 1,
+      "difficulty": 2,
+      "tags": "thcs,adverb"
+    },
+    {
+      "content": "The book _____ I read was interesting.",
+      "options": ["who", "which", "whose", "where"],
+      "correctIndex": 1,
+      "difficulty": 3,
+      "tags": "thcs,relative-clause"
+    },
+    {
+      "content": "Choose the correct passive: \"They built this house in 1990.\"",
+      "options": [
+        "This house is built in 1990.",
+        "This house was built in 1990.",
+        "This house has been built in 1990.",
+        "This house had built in 1990."
+      ],
+      "correctIndex": 1,
+      "difficulty": 3,
+      "tags": "thcs,passive-voice"
+    },
+    {
+      "content": "I wish I _____ taller.",
+      "options": ["am", "be", "were", "is"],
+      "correctIndex": 2,
+      "difficulty": 3,
+      "tags": "thcs,wish"
+    }
+  ]
+}

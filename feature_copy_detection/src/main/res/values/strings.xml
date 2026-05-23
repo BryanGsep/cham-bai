@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="copy_detect_feature_title">Phát hiện sao chép</string>
+    <string name="copy_detect_feature_desc">Phân tích thống kê — tìm cặp HS có dấu hiệu copy</string>
+    <string name="copy_detect_screen_title">Phát hiện sao chép</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phieu_feature_title">Thư viện phiếu trả lời</string>
+    <string name="phieu_feature_desc">Mẫu phiếu BGD + mẫu tuỳ chỉnh của bạn</string>
+
+    <string name="phieu_screen_title">Thư viện phiếu trả lời</string>
+    <string name="phieu_section_2025">Mẫu năm 2025 (Công văn 1239/BGDĐT-QLCL)</string>
+    <string name="phieu_section_2026">Mẫu năm 2026 (Công văn 1257/BGDĐT-QLCL)</string>
+    <string name="phieu_share_btn">Chia sẻ</string>
+    <string name="phieu_open_btn">Mở</string>
+    <string name="phieu_print_btn">In</string>
+</resources>

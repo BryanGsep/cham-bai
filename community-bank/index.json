@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-05-10",
+  "packs": [
+    {
+      "id": "toan-thpt-2026-de1",
+      "title": "Toán THPT QG 2026 — Đề luyện 1",
+      "subject": "Toán",
+      "grade": 12,
+      "questionCount": 10,
+      "author": "chambai-vn",
+      "license": "CC-BY-SA-4.0",
+      "description": "Đề luyện thi THPT Quốc gia môn Toán — gồm các câu đại số, hình học không gian, tích phân.",
+      "tags": ["thpt", "lop12", "luyen-thi"],
+      "pathRelativeToRoot": "packs/toan/thpt-2026-de1.json"
+    },
+    {
+      "id": "tieng-anh-thcs-grammar-1",
+      "title": "Tiếng Anh THCS — Ngữ pháp cơ bản (Pack 1)",
+      "subject": "Tiếng Anh",
+      "grade": 9,
+      "questionCount": 10,
+      "author": "chambai-vn",
+      "license": "CC-BY-SA-4.0",
+      "description": "Câu hỏi luyện tập ngữ pháp Tiếng Anh THCS: thì hiện tại, quá khứ, danh từ, động từ.",
+      "tags": ["thcs", "ngu-phap"],
+      "pathRelativeToRoot": "packs/tieng-anh/thcs-grammar-1.json"
+    },
+    {
+      "id": "van-thpt-luan-de-1",
+      "title": "Văn THPT — Luận đề (Pack 1)",
+      "subject": "Văn",
+      "grade": 12,
+      "questionCount": 8,
+      "author": "chambai-vn",
+      "license": "CC-BY-SA-4.0",
+      "description": "Câu hỏi trắc nghiệm về tác phẩm văn học chương trình THPT — Vợ Nhặt, Chí Phèo, Số Đỏ.",
+      "tags": ["thpt", "lop12", "van-hoc"],
+      "pathRelativeToRoot": "packs/van/thpt-luan-de-1.json"
+    }
+  ]
+}

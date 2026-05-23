@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pdf_feature_title">Quản lý đề thi</string>
+    <string name="pdf_feature_desc">Bộ câu hỏi · Tạo đề · Trộn mã đề</string>
+
+    <string name="pdf_screen_title">Trộn đề</string>
+    <string name="pdf_input_questions">Số câu hỏi gốc</string>
+    <string name="pdf_input_variants">Số mã đề muốn tạo</string>
+    <string name="pdf_input_seed">Seed (để tái tạo cùng kết quả)</string>
+    <string name="pdf_shuffle_questions">Trộn thứ tự câu hỏi</string>
+    <string name="pdf_shuffle_options">Trộn thứ tự đáp án (A/B/C/D)</string>
+    <string name="pdf_generate_btn">Tạo đề + Xuất PDF</string>
+    <string name="pdf_generated_success">Đã tạo %1$d mã đề</string>
+</resources>

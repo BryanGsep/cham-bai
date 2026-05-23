@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="omr_feature_title">Chấm trắc nghiệm</string>
+    <string name="omr_feature_desc">Quét phiếu trả lời, ra điểm trong 2 giây</string>
+
+    <string name="omr_screen_title">Chấm phiếu</string>
+    <string name="omr_capture_btn">Chụp phiếu</string>
+    <string name="omr_history_btn">Lịch sử</string>
+    <string name="omr_camera_permission_title">Cần quyền camera</string>
+    <string name="omr_camera_permission_desc">ChấmBài cần truy cập camera để quét phiếu trả lời. Dữ liệu chỉ xử lý trên thiết bị của bạn.</string>
+    <string name="omr_camera_permission_grant">Cấp quyền</string>
+    <string name="omr_processing">Đang xử lý phiếu…</string>
+    <string name="omr_score_label">Điểm: %1$d / %2$d</string>
+    <string name="omr_correct_label">Đúng %1$d câu</string>
+    <string name="omr_wrong_label">Sai %1$d câu</string>
+    <string name="omr_align_hint">Đặt phiếu trong khung hình, đảm bảo 4 góc hiện rõ</string>
+</resources>

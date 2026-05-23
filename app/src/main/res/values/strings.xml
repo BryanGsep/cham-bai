@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChấmBài</string>
+    <string name="app_tagline">Chấm bài thông minh, miễn phí cho giáo viên Việt</string>
+
+    <!-- Home -->
+    <string name="home_title">ChấmBài</string>
+    <string name="home_subtitle">Chọn chức năng</string>
+
+    <!-- Features -->
+    <string name="feature_omr_title">Chấm trắc nghiệm</string>
+    <string name="feature_omr_desc">Quét phiếu trả lời, chấm điểm tự động</string>
+
+    <string name="feature_phieu_title">Thư viện phiếu trả lời</string>
+    <string name="feature_phieu_desc">Mẫu BGD + mẫu tuỳ chỉnh của bạn</string>
+
+    <string name="feature_pdf_title">Quản lý đề thi</string>
+    <string name="feature_pdf_desc">Soạn câu hỏi, tạo đề và trộn mã đề</string>
+
+    <!-- Capability -->
+    <string name="cap_unavailable">Tính năng không khả dụng</string>
+    <string name="cap_requires">Yêu cầu:</string>
+    <string name="cap_your_device">Thiết bị của bạn:</string>
+    <string name="cap_close">Đóng</string>
+</resources>
